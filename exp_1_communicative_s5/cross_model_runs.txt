@@ -1,0 +1,10 @@
+# WP-D (E5) cross-model pairing: one run per line, "dir [name [reference_json]]".
+# $VARS are expanded by run_cross_model.py. Order here = row/column order of the 5x5 matrix;
+# job-array task i runs Director = line i // 5, Follower = line i % 5.
+# reference_json is only read for the diagonal (--check_reference); default dir/analysis_centered.json.
+$ARCHIVE/grounded_other/exp1/Qwen_Qwen2.5-14B-Instruct_10917856 Qwen2.5-14B
+$ARCHIVE/grounded_other/exp1/mistralai_Mistral-Small-24B-Instruct-2501_10921577 Mistral-Small-24B
+$ARCHIVE/grounded_other/exp1/google_gemma-2-27b-it_10921579 gemma-2-27b
+$ARCHIVE/grounded_other/exp1/Qwen_Qwen2.5-32B-Instruct_10921597 Qwen2.5-32B
+# 72B: final layer only; its centered analysis lives in $SCRATCH (plan §2). VERIFY this path before submitting.
+$ARCHIVE/grounded_other/exp1/Qwen_Qwen2.5-72B-Instruct_10947584 Qwen2.5-72B $SCRATCH/grounded_other/exp1/Qwen_Qwen2.5-72B-Instruct_10947584/analysis_centered.json

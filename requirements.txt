@@ -1,0 +1,21 @@
+# Dependencies for the grounding estimator / repeated-measures test / turn-stratified
+# probe pipeline (code/utils, code/exp_1_communicative_s5).
+#
+# To install:
+#   python -m venv venv
+#   source venv/bin/activate
+#   pip install -r requirements.txt
+
+accelerate==1.12.0
+datasets==4.5.0
+gudhi==3.11.0
+huggingface_hub==1.4.1
+matplotlib==3.10.8
+numpy==2.4.2
+pandas==3.0.0
+scikit-learn==1.8.0
+scipy==1.17.0
+seaborn==0.13.2
+torch==2.10.0
+transformers==5.1.0
+bitsandbytes>=0.45.0    # 4-bit quantization (--load_4bit flag in run_experiment.py)

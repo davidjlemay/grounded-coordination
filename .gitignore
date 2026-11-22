@@ -1,0 +1,12 @@
+outputs/
+analysis/
+logs/
+runs/
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.npy
+*.pt
+*.ckpt
+.DS_Store

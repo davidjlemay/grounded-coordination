@@ -1,0 +1,5 @@
+# WP-C run list for slurm_io_split.sh: "<run_dir> [<analysis_centered.json>]" per line.
+$ARCHIVE/grounded_other/exp1/Qwen_Qwen2.5-32B-Instruct_10921597
+# 72B: final layer only; its centered analysis lives in $SCRATCH. Set the second column to the
+# real path of its analysis_centered.json before submitting (placeholder below is a guess).
+$ARCHIVE/grounded_other/exp1/Qwen_Qwen2.5-72B-Instruct_10947584 $SCRATCH/grounded_other/exp1/Qwen_Qwen2.5-72B-Instruct_10947584/analysis_centered.json
