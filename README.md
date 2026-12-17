@@ -1,7 +1,7 @@
 # Grounded Coordination in LLM Dialogue
 
 Code and data for **"Grounded Coordination in LLM Dialogue: A Repeated-Measures Test for the
-Shared Frame Subspace"** (ICLR 2027).
+Shared Frame Subspace"** [ICLR 2027](https://openreview.net/forum?id=tIxc3VWdVK&referrer=%5BAuthor%20Console%5D%28%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions%29).
 
 <!-- TODO at camera-ready: add OpenReview / arXiv links and the final BibTeX below. -->
 
